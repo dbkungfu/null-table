@@ -1,5 +1,7 @@
 # NULL//TABLE
 
+**▶ [Live demo: dbkungfu.github.io/null-table](https://dbkungfu.github.io/null-table/)**
+
 **A game-night companion in one offline HTML file.** It's a score tracker, a countdown timer and a 3D dice roller in one, built for a phone that gets passed around the table.
 
 Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp and holographic cards that flicker and glitch. There's nothing to install and no account to create, and it works without an internet connection. Open the file and play.
@@ -48,6 +50,8 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
 - Everything is saved in your browser, so your players, scores and dice are still there next time you open it
 
 ## How to use
+
+The quickest way: open the **[live demo](https://dbkungfu.github.io/null-table/)** on your phone and add it to your home screen. To keep your own offline copy:
 
 1. Download [`index.html`](index.html). You can rename it, for example to `NullTable.html`.
 2. Open it in Chrome, Edge or Safari.
