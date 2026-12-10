@@ -13,7 +13,7 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
 ## Features
 
 ### Score tracker
-- 2 to 12 players, each with a name, a colour and one of 36 hand-drawn noir critters (grumpy cat, smug frog, sleepy owl and friends)
+- 2 to 12 players, each with a name, a colour and one of 80 hand-drawn noir icons: critters, heroes, myths, storybook villains and world legends (grumpy cat, brave knight, snake-hair Medusa, the big bad wolf, the Monkey King, Anubis, Zeus and friends)
 - Tap a card to add or take away points on a keypad with quick ±1, ±5 and ±10 chips
 - Cards re-sort by rank automatically, and the leader is called out
 - Undo, a first-player marker you can pass along, highest-wins or lowest-wins scoring, and drag-to-reorder seats
