@@ -2,9 +2,9 @@
 
 **▶ [Live demo: dbkungfu.github.io/null-table](https://dbkungfu.github.io/null-table/)**
 
-**A game-night companion in one offline HTML file.** It's a score tracker, a countdown timer and a 3D dice roller in one, built for a phone that gets passed around the table.
+**A game-night companion in one HTML file.** It's a score tracker, a countdown timer, a 3D dice roller and a set of table kits (teams, spinner, first player, turns and ambience music) in one, built for a phone that gets passed around the table.
 
-Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp and holographic cards that flicker and glitch. There's nothing to install and no account to create, and it works without an internet connection. Open the file and play.
+Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp and holographic cards that flicker and glitch. There's nothing to install and no account to create, and everything except the music works without an internet connection. Open it and play.
 
 <p>
   <img src="media/intro.gif" width="280" alt="Null Table booting up to the home screen">
@@ -13,7 +13,7 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
 ## Features
 
 ### Score tracker
-- 2 to 12 players, each with a name, a colour and one of 148 icons (animals, heroes, villains, myths and more)
+- 2 to 12 players, each with a name, a colour and one of 36 hand-drawn noir critters (grumpy cat, smug frog, sleepy owl and friends)
 - Tap a card to add or take away points on a keypad with quick ±1, ±5 and ±10 chips
 - Cards re-sort by rank automatically, and the leader is called out
 - Undo, a first-player marker you can pass along, highest-wins or lowest-wins scoring, and drag-to-reorder seats
@@ -44,8 +44,16 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
   <img src="media/dice.gif" width="280" alt="Throwing six dice onto the table">
 </p>
 
+### Table kits
+- **Teams:** split the players into 2 to 6 gangs, or deal a random seating order
+- **Spin:** a spinner wheel of players or your own slices
+- **First:** everyone puts a finger on the screen and the app picks who goes first
+- **Turns:** whose turn it is, the round count, time used per player and an optional turn limit
+- **Music:** ambience soundtracks in 11 mood tabs (fantasy, sci-fi, war, horror, mystery, calm and more) from YouTube, plus a random track roulette. Add your own YouTube links too; they're saved in your browser. Music keeps playing in a small floating screen while you use the other tools. It needs an internet connection and plays from the web version (YouTube won't play inside a file opened from your disk)
+- **Info:** a how-to for every tool, an about page and a list of what's new
+
 ### Everywhere
-- A single file that works fully offline
+- A single file that works fully offline (except Music)
 - Phone and desktop/TV layouts, and a mute button for the sound effects
 - Everything is saved in your browser, so your players, scores and dice are still there next time you open it
 
@@ -82,7 +90,7 @@ Null Table is licensed under the **[PolyForm Noncommercial License 1.0.0](LICENS
 
 For commercial use, ask the author first. [LICENSE.md](LICENSE.md) has the full terms.
 
-Third-party parts keep their own licenses. The icons are from [game-icons.net](https://game-icons.net) (CC BY 3.0), the fonts Bebas Neue and Share Tech Mono are under the SIL Open Font License 1.1, and three.js and cannon-es are under the MIT License.
+Third-party parts keep their own licenses. The fonts Bebas Neue and Share Tech Mono are under the SIL Open Font License 1.1, and three.js, cannon-es and fflate are under the MIT License.
 
 ## Credits
 

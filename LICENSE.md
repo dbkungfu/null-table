@@ -18,9 +18,8 @@ If you want to use it commercially, ask the author first.
 
 This license covers the Null Table code and the original design. It does not cover things that belong to other people, which keep their own licenses:
 
-- **Icons.** The player icons are from game-icons.net (https://game-icons.net), by Lorc, Delapouite and contributors, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). The attribution line in the app's Setup bar must stay if you share it.
 - **Fonts.** Bebas Neue and Share Tech Mono are free fonts licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
-- **Libraries.** three.js (https://threejs.org) and cannon-es (https://github.com/pmndrs/cannon-es) are bundled into the app file (`index.html`) and are licensed under the MIT License.
+- **Libraries.** three.js (https://threejs.org), cannon-es (https://github.com/pmndrs/cannon-es) and fflate (https://github.com/101arrowz/fflate) are bundled into the app file (`index.html`) and are licensed under the MIT License.
 
 ---
 
