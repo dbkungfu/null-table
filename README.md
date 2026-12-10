@@ -7,7 +7,7 @@
 Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp and holographic cards that flicker and glitch. There's nothing to install and no account to create, and everything except the music works without an internet connection. Open it and play.
 
 <p>
-  <img src="media/intro.gif" width="280" alt="Null Table booting up to the home screen">
+  <img src="media/intro.gif" width="280" alt="Null Table booting up to the start page">
 </p>
 
 ## Features
@@ -16,6 +16,7 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
 - 2 to 12 players, each with a name, a colour and one of 80 hand-drawn noir icons: critters, heroes, myths, storybook villains and world legends (grumpy cat, brave knight, snake-hair Medusa, the big bad wolf, the Monkey King, Anubis, Zeus and friends)
 - Tap a card to add or take away points on a keypad with quick ±1, ±5 and ±10 chips
 - Cards re-sort by rank automatically, and the leader is called out
+- Opens straight in Play mode; players are set up on the Lineup page (or with the Setup slide lock)
 - Undo, a first-player marker you can pass along, highest-wins or lowest-wins scoring, and drag-to-reorder seats
 - **Game Over** reveals the standings from last place to first, then saves the results as a picture to share
 
@@ -36,12 +37,12 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
 - d4, d6, d8, d10, d12, d20 and a true 100-sided d100
 - Fill the tray from gumball-style tubes, then throw them onto a physics table. Tap **Throw**, or give your phone a shake
 - Fair rolls from your device's secure random number generator, with squishy see-through jelly dice
-- Settled dice line up sorted by value, high to low or low to high
+- Settled dice line up sorted by value, high to low or low to high, and the view zooms in so a few dice fill the table
 
 <p>
   <img src="media/dicesetup.gif" width="280" alt="Choosing dice from the tubes">
   &nbsp;
-  <img src="media/dice.gif" width="280" alt="Throwing six dice onto the table">
+  <img src="media/dice.gif" width="280" alt="Throwing six dice; the camera zooms in once they settle and line up">
 </p>
 
 ### Table kits
@@ -52,6 +53,10 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
 - **Turns:** whose turn it is, the round count, time used per player and an optional turn limit
 - **Music:** ambience soundtracks in 11 mood tabs (fantasy, sci-fi, war, horror, mystery, calm and more) from YouTube, plus a random track roulette. Add your own YouTube links too; they're saved in your browser. Music keeps playing while you use the other tools; tap the little music note at the top right to jump back to it. It needs an internet connection and plays from the web version (YouTube won't play inside a file opened from your disk)
 - **Info:** a how-to for every tool, an about page and a list of what's new
+
+<p>
+  <img src="media/lineup.gif" width="280" alt="Booking a new suspect on the lineup and dragging a mugshot to a new seat">
+</p>
 
 ### Everywhere
 - A single file that works fully offline (except Music)
