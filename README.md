@@ -45,6 +45,7 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
 </p>
 
 ### Table kits
+- **Players:** the lineup, opened from the top of the start page. Add a suspect, tap a mugshot to change the name, colour or critter, and hold and drag to change seats. Every kit uses this one list
 - **Teams:** split the players into 2 to 6 gangs, or deal a random seating order
 - **Spin:** a spinner wheel of players or your own slices
 - **First:** everyone puts a finger on the screen and the app picks who goes first
