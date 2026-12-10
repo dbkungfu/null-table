@@ -49,7 +49,7 @@ Null Table has a gritty noir-meets-cyberpunk look: a dark room, a single lamp an
 - **Spin:** a spinner wheel of players or your own slices
 - **First:** everyone puts a finger on the screen and the app picks who goes first
 - **Turns:** whose turn it is, the round count, time used per player and an optional turn limit
-- **Music:** ambience soundtracks in 11 mood tabs (fantasy, sci-fi, war, horror, mystery, calm and more) from YouTube, plus a random track roulette. Add your own YouTube links too; they're saved in your browser. Music keeps playing in a small floating screen while you use the other tools. It needs an internet connection and plays from the web version (YouTube won't play inside a file opened from your disk)
+- **Music:** ambience soundtracks in 11 mood tabs (fantasy, sci-fi, war, horror, mystery, calm and more) from YouTube, plus a random track roulette. Add your own YouTube links too; they're saved in your browser. Music keeps playing while you use the other tools; tap the little music note at the top right to jump back to it. It needs an internet connection and plays from the web version (YouTube won't play inside a file opened from your disk)
 - **Info:** a how-to for every tool, an about page and a list of what's new
 
 ### Everywhere
